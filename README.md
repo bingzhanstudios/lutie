@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="https://acervo-de-embalagens.vercel.app/"><img alt="Site" src="https://img.shields.io/badge/site-no%20ar-c6ff00?style=flat-square&labelColor=0b0b0c"></a>
+  <img alt="Acervo público" src="https://img.shields.io/badge/acervo-p%C3%BAblico-8b5cf6?style=flat-square&labelColor=0b0b0c">
+  <img alt="Curadoria assinada" src="https://img.shields.io/badge/curadoria-assinada-informational?style=flat-square&labelColor=0b0b0c">
+  <img alt="Gratuito" src="https://img.shields.io/badge/acesso-gratuito-c6ff00?style=flat-square&labelColor=0b0b0c">
+  <img alt="UFPB" src="https://img.shields.io/badge/equipe-UFPB-informational?style=flat-square&labelColor=0b0b0c">
+</p>
+
 # lutie — acervo público de design gráfico
 
 **[acervo-de-embalagens.vercel.app](https://acervo-de-embalagens.vercel.app/)**
@@ -5,6 +13,18 @@
 A lutie é um acervo digital, público e colaborativo de design gráfico, com curadoria assinada. Começamos pelas embalagens e estamos crescendo para cartazes, panfletos, identidades visuais e outras peças do meio criativo.
 
 É um projeto da **Bingzhan Studio®**, feito pelos estudantes **Renato Sousa**, **Cauan** e **Nicole**, da UFPB.
+
+<details>
+<summary><b>Índice</b></summary>
+
+- [Por que existe](#por-que-existe)
+- [Como visitar](#como-visitar)
+- [Como enviar suas peças](#como-enviar-suas-peças)
+- [Seu trabalho está aqui e você quer tirar?](#seu-trabalho-está-aqui-e-você-quer-tirar)
+- [Apoie](#apoie)
+- [Sobre este repositório](#sobre-este-repositório)
+
+</details>
 
 ---
 
@@ -24,7 +44,10 @@ O que nos diferencia de um mural de imagens:
 
 ## Como visitar
 
-Abra o site e navegue. **Não precisa de cadastro**, não tem anúncio e ninguém paga para ver o acervo.
+Abra o site e navegue.
+
+> [!TIP]
+> **Não precisa de cadastro**, não tem anúncio e ninguém paga para ver o acervo.
 
 - **Início:** as peças, com filtros e busca.
 - **Índice:** a lista completa do acervo, em texto.
@@ -52,7 +75,8 @@ Qualquer pessoa pode mandar peças: embalagens, cartazes, panfletos, identidades
 
 ## Seu trabalho está aqui e você quer tirar?
 
-Respeitamos o direito de quem criou. Se você é o designer, a agência ou a marca de alguma peça do acervo e não quer que ela fique no site, mande um e-mail com o link da peça para a curadoria, pelo botão **Falar com a curadoria** da página Apoie. Tiramos em até 24 horas úteis, sem burocracia.
+> [!IMPORTANT]
+> Respeitamos o direito de quem criou. Se você é o designer, a agência ou a marca de alguma peça do acervo e não quer que ela fique no site, mande um e-mail com o link da peça para a curadoria, pelo botão **Falar com a curadoria** da página Apoie. Tiramos em até 24 horas úteis, sem burocracia.
 
 As imagens do acervo são para estudo, pesquisa e referência. Elas continuam sendo de quem as criou, e o acervo não dá licença de uso comercial. O texto completo está no **Aviso legal e termos de uso**, no rodapé do site.
 
@@ -66,6 +90,9 @@ A lutie é independente, pública e sem fins lucrativos: não tem anúncio e nã
 
 ## Sobre este repositório
 
-Este repositório apresenta a lutie. **O site é público, mas o código dele não é aberto**, e por isso ele não está aqui. Para falar com a equipe, use a página Apoie do site.
+Este repositório apresenta a lutie. Para falar com a equipe, use a página Apoie do site.
+
+> [!NOTE]
+> **O site é público, mas o código dele não é aberto**, e por isso ele não está aqui.
 
 <sub>lutie · um projeto da Bingzhan Studio® · Renato Sousa, Cauan e Nicole (UFPB)</sub>
