@@ -6,7 +6,9 @@
   <img alt="UFPB" src="https://img.shields.io/badge/equipe-UFPB-informational?style=flat-square&labelColor=0b0b0c">
 </p>
 
-# lutie — acervo público de design gráfico
+# lutie
+
+Acervo público de design gráfico.
 
 **[acervo-de-embalagens.vercel.app](https://acervo-de-embalagens.vercel.app/)**
 
