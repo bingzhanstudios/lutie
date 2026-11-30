@@ -97,4 +97,4 @@ Este repositório apresenta a lutie. Para falar com a equipe, use a página Apoi
 > [!NOTE]
 > **O site é público, mas o código dele não é aberto**, e por isso ele não está aqui.
 
-<sub>lutie · um projeto da Bingzhan Studio® · Renato Sousa, Cauan e Nicole (UFPB)</sub>
+<sub>lutie, um projeto da Bingzhan Studio®, Renato Sousa, Cauan e Nicole (UFPB)</sub>
